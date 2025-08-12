@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "smartbin"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "smartbin-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./connector"]
